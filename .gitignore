@@ -1,0 +1,35 @@
+# Ambiente virtual
+venv/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Linux
+*.swp
+*~
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# OpenGL / imagens geradas
+*.png
+*.jpg
+*.jpeg
+
+# Sistema
+.DS_Store
+Thumbs.db

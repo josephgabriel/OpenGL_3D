@@ -1,0 +1,12 @@
+Missão 3 – A Pirâmide de Pentagar
+Nas ruínas do antigo sistema geométrico, repousa a lendária Pirâmide de Pentagar, uma construção
+sagrada composta por uma base pentagonal e cinco faces triangulares que se erguem rumo ao infinito.
+Sua missão é reconstruir esse objeto sem auxílio das formas automáticas da GLUT, utilizando apenas sua
+habilidade com vértices, polígonos e a lógica do espaço tridimensional.
+Modele uma pirâmide com base pentagonal em OpenGL puro (GL_POLYGON para a base e
+GL_TRIANGLES para as faces).
+Posicione manualmente os vértices da base e do vértice superior (ápice).
+
+Apresente a pirâmide sob três ângulos diferentes, simulando a observação de um arqueólogo em
+exploração: visão frontal, visão superior e visão lateral.
+A base pode estar sobre o plano XY, e o ápice se projetando ao longo do eixo Z.
